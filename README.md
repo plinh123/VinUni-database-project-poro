@@ -66,7 +66,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 
 - **Database Management System:** MySQL 8.0+ (MySQL Workbench & CLI)
 - **Backend Framework:** Python (Flask or FastAPI) / Node.js (Express) with `mysql-connector` / `mysql2` using prepared statements
-- **Frontend:** HTML5, CSS3 (Bootstrap / Tailwind CSS), JavaScript (Chart.js for Winrate/KDA/Time-series visualizations)
+- **Frontend:** HTML5, JavaScript (Chart.js for Winrate/KDA/Time-series visualizations)
 - **Data Source:** Official Worlds 2024–2026 match & player telemetry datasets (Oracle's Elixir / Riot Data Dragon)
 - **Version Control & Design:** Git & GitHub, dbdiagram.io / MySQL Workbench (for ERD modeling)
 
