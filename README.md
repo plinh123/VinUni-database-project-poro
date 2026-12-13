@@ -2,11 +2,11 @@
 
 **Course:** COMP3030 – Databases and Database Systems (Fall 2026)  
 **Institution:** VinUniversity  
-**Repository Naming Convention:** `VinUni-database-project-worldsdb`  
+**Repository Naming Convention:** `VinUni-database-project-poro`  
 
 ---
 
-## 📄 Brief Description
+## Brief Description
 
 ### Overview
 The **LoL Worlds Esports Operations & Analytics System** is a MySQL-backed information system and web platform designed to manage tournament logistics, team rosters, match series, game results, and granular champion/player performance statistics across the **League of Legends World Championship (Worlds 2024–2026)**.
@@ -16,7 +16,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 
 ---
 
-## 🎯 Functional & Non-Functional Requirements
+## Functional & Non-Functional Requirements
 
 ### Functional Requirements
 1. **Entities Management (CRUD & Search):**
@@ -43,7 +43,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 
 ---
 
-## 🧱 Planned Core Entities (3NF Preliminary Schema)
+## Planned Core Entities (3NF Preliminary Schema)
 
 | Entity | Primary Key | Key Attributes & Foreign Keys | Description |
 | :--- | :--- | :--- | :--- |
@@ -62,7 +62,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 - **Database Management System:** MySQL 8.0+ (MySQL Workbench & CLI)
 - **Backend Framework:** Python (Flask or FastAPI) / Node.js (Express) with `mysql-connector` / `mysql2` using prepared statements
@@ -72,17 +72,17 @@ Competitive esports tournaments generate complex, interrelated relational data s
 
 ---
 
-## 👥 Team Members and Roles
+## Team Members and Roles
 
 | Member Name | Student ID | GitHub Handle | Primary Role & Responsibilities |
 | :--- | :--- | :--- | :--- |
-| **Do Phuong Linh** | `V202502939` | `@username1` | **Project Lead & Database Architect** — ERD design, 3NF normalization, DDL scripts, indexing & partitioning. |
-| **Nguyen Ha My** | `V202502445` | `@username2` | **Database Logic & Security Engineer** — Stored procedures, triggers, views, MySQL RBAC users, and data seeding. |
-| **Le Cong Duy** | `[ID]` | `@username3` | **Backend Developer** — REST API endpoints, prepared SQL queries, authentication, and OLTP performance testing. |
+| **Do Phuong Linh** | `V202502939` | `@plinh123` | **Project Lead & Database Architect** — ERD design, 3NF normalization, DDL scripts, indexing & partitioning. |
+| **Nguyen Ha My** | `V202502445` | `@Moriarty2011` | **Database Logic & Security Engineer** — Stored procedures, triggers, views, MySQL RBAC users, and data seeding. |
+| **Le Cong Duy** | `V202502713` | `@Dayellowthing` | **Backend Developer** — REST API endpoints, prepared SQL queries, authentication, and OLTP performance testing. |
 
 ---
 
-## 📅 Project Timeline
+## Project Timeline
 
 | Milestone / Activity | Target Date | Key Deliverables |
 | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ Competitive esports tournaments generate complex, interrelated relational data s
 
 ---
 
-## 🚀 Planned Repository Structure
+## Planned Repository Structure
 
 ```text
 VinUni-database-project-worldsdb/
